@@ -32,3 +32,8 @@ dl { display: grid; grid-template-columns: max-content 1fr; gap: .4rem 1.5rem; m
 dt { color: var(--muted); }
 dd { margin: 0; }
 footer { margin-top: 4rem; font-size: .85rem; }
+.job { margin-bottom: 2rem; }
+.job-head { margin-bottom: .5rem; }
+.job-head .muted { float: right; }
+@media (max-width: 600px) { .job-head .muted { float: none; display: block; } }
+@media print { nav, .cursor { display: none; } body { background: #fff; color: #000; } }

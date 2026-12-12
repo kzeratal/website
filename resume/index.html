@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Résumé · Jimmy Kao</title>
+  <meta name="description" content="Résumé of Jimmy Kao, systems and backend software engineer.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='80'>&gt;_</text></svg>">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main>
+    <nav><a href="/">~</a><a href="/resume/" aria-current="page">/resume</a><a href="/uses/">/uses</a></nav>
+
+    <p class="prompt">cat resume.txt</p>
+    <h1>Jimmy Kao<span class="cursor">&nbsp;</span></h1>
+    <p>Systems &amp; Backend Software Engineer</p>
+    <p class="muted"><a href="mailto:skzeratal@gmail.com">skzeratal@gmail.com</a> · <a href="/resume.pdf">download pdf</a></p>
+
+    <h2 class="prompt">cat summary.txt</h2>
+    <p>Systems and backend software engineer with 5+ years of experience building Linux communication daemons, REST APIs, and enterprise services spanning cloud and on-premises environments. Experienced in designing reliable systems, evolving production systems, and delivering measurable improvements in latency and throughput.</p>
+
+    <h2 class="prompt">ls ~/experience</h2>
+    <div class="job">
+      <p class="job-head"><strong>Trend Micro</strong> · Senior Research Engineer <span class="muted">Nov 2022 – Present</span></p>
+      <ul>
+        <li>Owned a reusable Linux communication daemon for telemetry, configuration, and remote commands; advised appliance and cloud teams on integrations across five appliance product lines while maintaining cross-version compatibility for thousands of cloud-connected agents.</li>
+        <li>Integrated Trend Vision One Sandbox Analysis into Deep Discovery Inspector (DDI), implementing layered hash-based deduplication to avoid redundant submissions and repeated analysis; the resulting capability accounted for approximately 15% of DDI's revenue.</li>
+        <li>Designed and implemented a certificate authority (CA) management system for agent-server communication across multiple services, enabling zero-downtime certificate rotation through intermediate CA certificate distribution and overlapping server certificate validity.</li>
+        <li>Designed and implemented the appliance upgrade flow across OS, application, and database layers, including database binary replacement and database cluster migration.</li>
+        <li>Designed, implemented, and drove cross-team alignment on a standardized email OTP MFA user flow.</li>
+        <li>Designed a centralized detection-rule configuration using a sparse override model (typically storing fewer than 100 of ~3,400 rules) to reduce persisted state while enabling detailed audit logging across connected appliances.</li>
+        <li>Replaced a legacy custom thread pool framework in a C-based appliance service with a simplified pthread implementation, minimizing critical sections and adding runtime statistics to improve maintainability and resource visibility.</li>
+        <li>Built a Rust-based agent simulator that generated telemetry over configurable time ranges for data preparation or at a target rate for performance testing.</li>
+        <li>Provided technical mentorship and onboarding through architecture guidance, task planning, and debugging support, enabling independent feature ownership and delivery.</li>
+      </ul>
+    </div>
+    <div class="job">
+      <p class="job-head"><strong>Funcode</strong> · Backend Engineer <span class="muted">Apr 2021 – Sep 2022</span></p>
+      <ul>
+        <li>Refactored the event check-in service with RabbitMQ-based asynchronous processing, reducing production p95 latency from 1,000 ms to 150 ms and increasing throughput by approximately 6×.</li>
+        <li>Built an event ticketing backend from the ground up, designing REST APIs, database schemas, and a third-party payment integration.</li>
+        <li>Introduced Redis caching for frequently accessed database queries, reducing p95 API latency by 40% in load tests.</li>
+        <li>Built an automated test suite from scratch, increasing code coverage from 0% to approximately 80%.</li>
+      </ul>
+    </div>
+
+    <h2 class="prompt">cat skills.txt</h2>
+    <dl>
+      <dt>Domains</dt><dd>Linux Systems Programming, Backend Development, Network Protocols, PKI &amp; Certificate Lifecycle Management</dd>
+      <dt>Languages</dt><dd>C, Python, Rust</dd>
+      <dt>Backend &amp; Data</dt><dd>REST APIs, PostgreSQL, Redis, RabbitMQ</dd>
+      <dt>Diagnostics</dt><dd>GDB, strace, perf, Valgrind, tcpdump, Wireshark, eBPF</dd>
+    </dl>
+
+    <h2 class="prompt">cat education.txt</h2>
+    <p><strong>National Chung Cheng University</strong> <span class="muted">2020</span><br>M.S. in Computer Science &amp; Information Engineering</p>
+
+    <footer class="muted">© 2026 Jimmy Kao</footer>
+  </main>
+</body>
+</html>
