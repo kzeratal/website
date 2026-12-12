@@ -1,0 +1,34 @@
+:root {
+  --bg: #1a1b26; --fg: #c0caf5; --muted: #737aa2;
+  --accent: #7aa2f7; --green: #9ece6a; --line: #292e42;
+}
+@media (prefers-color-scheme: light) {
+  :root { --bg: #f5f5f7; --fg: #343b58; --muted: #6a6f87; --accent: #2959aa; --green: #33635c; --line: #dcdee3; }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--bg); color: var(--fg);
+  font: 16px/1.65 ui-monospace, "JetBrains Mono", "Fira Code", Menlo, Consolas, monospace;
+}
+main { max-width: 680px; margin: 0 auto; padding: 4rem 1.5rem; }
+nav { display: flex; gap: 1.5rem; margin-bottom: 3rem; font-size: .9rem; }
+a { color: var(--accent); text-decoration: none; border-bottom: 1px dashed currentColor; }
+a:hover { border-bottom-style: solid; }
+nav a[aria-current] { color: var(--fg); border-bottom-style: solid; }
+.prompt { color: var(--green); }
+.prompt::before { content: "$ "; color: var(--muted); }
+h1 { font-size: 1.8rem; margin: .2rem 0 1rem; }
+h1 .cursor { display: inline-block; width: .6ch; background: var(--fg); animation: blink 1s steps(1) infinite; }
+@keyframes blink { 50% { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { h1 .cursor { animation: none; } }
+h2 { font-size: 1rem; margin: 3rem 0 1rem; }
+p { margin: 0 0 1rem; }
+.muted { color: var(--muted); }
+ul { padding-left: 1.2rem; margin: 0 0 1rem; }
+li { margin: .25rem 0; }
+li::marker { color: var(--muted); }
+.links { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; list-style: none; padding: 0; }
+dl { display: grid; grid-template-columns: max-content 1fr; gap: .4rem 1.5rem; margin: 0; }
+dt { color: var(--muted); }
+dd { margin: 0; }
+footer { margin-top: 4rem; font-size: .85rem; }
