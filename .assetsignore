@@ -1,0 +1,6 @@
+.git
+.gitattributes
+.assetsignore
+README.md
+wrangler.jsonc
+node_modules
